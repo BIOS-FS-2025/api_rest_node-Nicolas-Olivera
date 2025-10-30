@@ -1,10 +1,10 @@
-# 🧠 API REST con Node.js, Express y MongoDB
+# API REST con Node.js, Express y MongoDB
 
 Entregable de creación de API utilizando **Node.js**, **Express**, **MongoDB (Mongoose)**, **JWT** y **bcryptjs**.
 
 ---
 
-# 🚀 Características principales
+# Características principales
 
 * Registro e inicio de sesión de usuarios con contraseña encriptada.
 * Generación y validación de tokens JWT.
@@ -14,7 +14,7 @@ Entregable de creación de API utilizando **Node.js**, **Express**, **MongoDB (M
 
 ---
 
-# 📂 Estructura del proyecto
+# Estructura del proyecto
 
 ```
 api-rest-node/
@@ -39,22 +39,22 @@ api-rest-node/
 
 ---
 
-# ⚙️ Instalación y ejecución
+# Instalación y ejecución
 
-1️⃣ Clonar el repositorio
+1- Clonar el repositorio
 
 ```bash
 git clone https://github.com/TU_USUARIO/api-rest-node.git
 cd api-rest-node
 ```
 
-2️⃣ Instalar dependencias
+2- Instalar dependencias
 
 ```bash
 npm install
 ```
 
-3️⃣ Crear un archivo `.env` en la raíz con el siguiente contenido:
+3- Crear un archivo `.env` en la raíz con el siguiente contenido:
 
 ```
 PORT=5000
@@ -62,7 +62,7 @@ MONGO_URI=mongodb://localhost:27017/api_rest
 JWT_SECRET=miclavesupersecreta
 ```
 
-4️⃣ Iniciar el servidor
+4- Iniciar el servidor
 
 ```bash
 node server.js
@@ -76,9 +76,9 @@ Deberías ver:
 ```
 
 ---
-# 📡 Endpoints principales
+# Endpoints principales
 
-# 🔐 Autenticación
+# Autenticación
 
 # Registro
 
@@ -122,9 +122,9 @@ Deberías ver:
 
 ---
 
-# 📝 CRUD de Tareas (rutas protegidas)
+# CRUD de Tareas (rutas protegidas)
 
-👉 Todas requieren el header:
+Todas requieren el header:
 
 ```
 Authorization: Bearer TU_TOKEN_DEL_LOGIN
@@ -176,7 +176,7 @@ Elimina una tarea por su ID.
 
 ---
 
-## 🧠 Tecnologías utilizadas
+# Tecnologías utilizadas
 
 * Node.js
 * Express
@@ -187,14 +187,14 @@ Elimina una tarea por su ID.
 
 ---
 
-## 🧩 Cómo probar con Postman
+# Cómo probar con Postman
 
-1️⃣ Registrar usuario → `/api/auth/register`
-2️⃣ Login → copiar el token JWT
-3️⃣ Crear tarea (POST `/api/tasks`) → agregar el header:
+1- Registrar usuario → `/api/auth/register`
+2- Login → copiar el token JWT
+3️- Crear tarea (POST `/api/tasks`) → agregar el header:
 
 ```
 Authorization: Bearer TU_TOKEN_AQUI
 ```
 
-4️⃣ Consultar, actualizar y eliminar tareas.
+4️- Consultar, actualizar y eliminar tareas.
